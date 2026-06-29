@@ -1,0 +1,5 @@
+{
+  "name": "CivicLens",
+  "description": "AI-powered hyperlocal civic issue reporting and resolution platform built with Gemini. Snap a photo or short video of a community problem and Gemini triages it, scores severity, routes it to the right department, and drafts the complaint.",
+  "requestFramePermissions": ["camera", "microphone", "geolocation"]
+}

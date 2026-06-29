@@ -1,0 +1,35 @@
+{
+  "name": "CivicLens — Community Hero",
+  "short_name": "CivicLens",
+  "description": "AI-powered hyperlocal civic issue reporting, verification and resolution — from a photo to a fixed street in one tap.",
+  "id": "/",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#eef2f6",
+  "theme_color": "#059669",
+  "categories": ["utilities", "productivity", "social"],
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Report an issue",
+      "short_name": "Report",
+      "url": "/report",
+      "description": "Snap a photo and let AI triage a new civic issue"
+    },
+    {
+      "name": "Live map",
+      "short_name": "Map",
+      "url": "/map",
+      "description": "See nearby reported issues on the map"
+    }
+  ]
+}
